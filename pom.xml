@@ -56,6 +56,11 @@
 			<dependency>
 				<groupId>org.springframework.ai</groupId>
 				<artifactId>spring-ai-bom</artifactId>
+				<!--Bill of materials -a special Maven POM file that manages the versions of all
+				 Spring AI dependencies to ensure they are compatible and work together seamlessly
+
+				 define a single version for the entire suite of Spring AI modules
+				 -->
 				<version>${spring-ai.version}</version>
 				<type>pom</type>
 				<scope>import</scope>
@@ -114,6 +119,6 @@
 				</executions>
 			</plugin>
 		</plugins>
+		<finalName>shopping-cart-mcpserver1</finalName>
 	</build>
-
 </project>

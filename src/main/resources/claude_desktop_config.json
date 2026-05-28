@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "shopping-cart-mcpserver": {
+      "command": "/usr/bin/java",
+      "args": [
+        "-jar",
+        "/Users/mugdhah/mhwork/AI_JAVA/springai-mcp-shopping-cart/target/shopping-cart-mcpserver.jar"
+      ]
+    }
+  }
+}
